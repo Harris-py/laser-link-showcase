@@ -2,7 +2,9 @@
 
 Sends music, text and Morse code through the air on a laser beam.
 
-**[See it in motion on the project page](https://harris-py.github.io/projects/laser-link.html)**
+[![Laser Link front page](images/cover.webp)](https://harris-py.github.io/projects/laser-link.html)
+
+**[See it on my website](https://harris-py.github.io/projects/laser-link.html)**
 
 ![The receiver page with simulated signal data](images/laser.webp)
 
